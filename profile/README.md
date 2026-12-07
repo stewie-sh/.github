@@ -15,4 +15,4 @@ Built by [Vinh Nguyen (`@MrWarPro`)](https://github.com/MrWarPro) — [stewie.sh
 
 ### Contact & Writing
 
-[stewie.sh](https://www.stewie.sh) · [hello@stewie.sh](mailto:hello@stewie.sh) · Creator's technical writing: [vinhtn.me](https://vinhtn.me) · [BlueSky (`@vinhtn.me`)](https://bsky.app/profile/vinhtn.me)
+[stewie.sh](https://www.stewie.sh) · [hello@stewie.sh](mailto:hello@stewie.sh) · Technical writing: [vinhtn.me](https://vinhtn.me) · [BlueSky (`@vinhtn.me`)](https://bsky.app/profile/vinhtn.me)
